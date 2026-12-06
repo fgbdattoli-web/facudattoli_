@@ -1,7 +1,10 @@
-<html>
+<!doctype html>
+<html lang="es">
   <head>
-    
+    <meta charset="UTF-8">
     <title>Pizza Margherita</title>
+    <script src="./JavaScript/script.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="./css/colores.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
@@ -10,9 +13,8 @@
     <header>
       <img class="logo" src="./fotos/pizza-logo_25327-260.avif" alt="Logo de pizza">
       <h1>Pizza Margherita</h1>
-      <img class="logo" src="./fotos/wasp.png" alt="WhatsApp">
-      <img class="logo" src="./fotos/logotipo-instagram_1199-122.avif" alt="Instagram">
-      <img class="logo" src="./fotos/facebook.png" alt="Facebook">
+      <a href="https://wa.me/5491122554880" target="_blank" rel="noopener noreferrer"><img class="logo" src="./fotos/wasp.png" alt="WhatsApp"></a>
+      <a href="https://www.instagram.com/facudattoli_/" target="_blank" rel="noopener noreferrer"><img class="logo" src="./fotos/logotipo-instagram_1199-122.avif" alt="Instagram"></a>
     </header>
     
    <nav>
@@ -21,61 +23,72 @@
     <a href="https://www.youtube.com/watch?v=KYUR_m6iSZU" target="_blank" rel="noopener noreferrer">Pizza de Argentina</a>
     <a href="https://www.youtube.com/watch?v=KNm12l3PaoE" target="_blank" rel="noopener noreferrer">Pizza en Nápoles</a>
     <a href="contactos.html">Contacto</a>
+    <button id="modo-inclusivo" type="button">Modo inclusivo</button>
    </nav>
 
-<h2 class="azul">Ingredientes</h2>
-    <ul>
+<main class="maqueta">
+  <section class="receta">
+    <div class="ingredientes">
+      <h2 class="azul">Ingredientes</h2>
+      <ul>
         <li>Harina</li>
         <li>Agua tibia</li>
         <li>Levadura seca</li>
         <li>Sal</li>
-        <li>Aceite de oliva</li>S
+        <li>Aceite de oliva</li>
         <li>Tomate o salsa de tomate</li>
         <li>Muzzarella fresca</li>
         <li>Albahaca</li>
         <li>Ajo</li>
-        
-    </ul>
-<h2 class="red">Preparacion</h2>
-    <ol>
-        <li>Disolver la levadura en el agua tibia</li>
-        <li>Mezclar la harina con sal, agregar el agua con levadura y el aceite, y amasar hasta lograr una masa lisa y elastica</li>
-        <li>Dejar leudar lamasa tapada hasta que duplique su tamaño</li>
-        <li>Dividir en bollos y dejar reposar un rato mas</li>
-        <li>Precalentar el horno con una bandeja</li>
-        <li>Triturar los tomates con el ajo, aceite y sal</li>
-        <li>Hornear hasta que el borde este dorado y que el queso este derretido</li>
-        <li>Sacar del horno,agregar albahaca fresca y un poco de aceite </li>
-    </ol>
- <br>
-   <p>Aca se ve como quedaria una pizza con los ingredientes </p>
-<img src="./fotos/pizza.jpg.jpeg" alt="imagen no disponible">
-<audio controls>
-   <source src="./audios/yoshi-2.mp3" type="audio/mpeg">
-</audio>
-<br>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/xKDnD8sJsuY?si=FsrRBn2xe1fGdqis" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<br>
-<iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d2723.6996848772615!2d12.493243619390975!3d41.88822216973954!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sitalia%20pizza%20roma!5e0!3m2!1ses-419!2sar!4v1791933252452!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-<br>
-<a target="_blank" href="https://www.italymagazine.com/featured-story/pizza-margherita-history-and-recipe">explicacion de la pizza margherita</a>
-<br>
-<a target="_blank" href="https://historia.nationalgeographic.com.es/a/la-invencion-de-la-pizza-margarita_24439">como surgio la pizza margherita</a>
-<br>
-<a target="_blank" href="https://es.wikipedia.org/wiki/Pizza_margarita">definicion de la pizza margherita</a>
-<br>
-<a target="_blank" href="https://www.italia.it/es/campania/napoles/que-hacer/pizza">pizza en napoles</a>
+      </ul>
+    </div>
+    <div class="preparacion">
+      <h2 class="red">Preparación</h2>
+      <ol>
+      <li>Disolver la levadura en el agua tibia.</li>
+      <li>Mezclar la harina con la sal, agregar el agua con levadura y el aceite, y amasar hasta lograr una masa lisa y elástica.</li>
+      <li>Dejar leudar la masa tapada hasta que duplique su tamaño.</li>
+      <li>Dividir en bollos y dejar reposar un rato más.</li>
+      <li>Precalentar el horno con una bandeja.</li>
+      <li>Triturar los tomates con el ajo, el aceite y la sal.</li>
+      <li>Hornear hasta que el borde esté dorado y el queso derretido.</li>
+      <li>Sacar del horno, agregar albahaca fresca y un poco de aceite.</li>
+      </ol>
+    </div>
+    <div class="fotos">
+      <div class="foto">
+        <p>Así se vería una pizza con estos ingredientes.</p>
+        <img src="./fotos/pizza.jpg.jpeg" alt="Pizza con sus ingredientes">
+        <audio controls>
+          <source src="./audios/yoshi-2.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+    </div>
+  </section>
+
+  <aside class="videos">
+    <iframe src="https://www.youtube.com/embed/xKDnD8sJsuY?si=FsrRBn2xe1fGdqis" title="Video sobre pizza Margherita" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </aside>
+</main>
+
+<iframe class="mapa-principal" src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d2723.6996848772615!2d12.493243619390975!3d41.88822216973954!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sitalia%20pizza%20roma!5e0!3m2!1ses-419!2sar!4v1791933252452!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Mapa de una pizzería en Roma"></iframe>
+<div class="enlaces">
+  <a target="_blank" href="https://www.italymagazine.com/featured-story/pizza-margherita-history-and-recipe">Explicación de la pizza Margherita</a>
+  <a target="_blank" href="https://historia.nationalgeographic.com.es/a/la-invencion-de-la-pizza-margarita_24439">Cómo surgió la pizza Margherita</a>
+  <a target="_blank" href="https://es.wikipedia.org/wiki/Pizza_margarita">Definición de la pizza Margherita</a>
+  <a target="_blank" href="https://www.italia.it/es/campania/napoles/que-hacer/pizza">Pizza en Nápoles</a>
+</div>
 
 <footer>
-  <iframe class="mapa" src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d2723.6996848772615!2d12.493243619390975!3d41.88822216973954!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sitalia%20pizza%20roma!5e0!3m2!1ses-419!2sar!4v1791933252452!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
   <div class="redes">
-    <img src="./fotos/wasp.png" alt="WhatsApp">
-    <img src="./fotos/facebook.png" alt="Facebook">
-    <img src="./fotos/logotipo-instagram_1199-122.avif" alt="Instagram">
+    <a href="https://wa.me/5491122554880" target="_blank" rel="noopener noreferrer"><img src="./fotos/wasp.png" alt="WhatsApp"></a>
+    <a href="https://www.instagram.com/facudattoli_/" target="_blank" rel="noopener noreferrer"><img src="./fotos/logotipo-instagram_1199-122.avif" alt="Instagram"></a>
   
   </div>
-  <div class="footer-box">Facundo Dattoli<br>16 años</div>
+  <button id="datos-creador" type="button">Datos del creador</button>
 </footer>
+
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
 
 </body>
 

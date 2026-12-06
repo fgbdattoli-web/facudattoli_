@@ -1,22 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
+
 .azul {color: blue;}
 .red {color: rgb(255, 30, 0);}
-body {background-color: rgb(194, 200, 142);}
+body {
+    background-color: rgb(194, 200, 142);
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
 header {
     display: flex;
     align-items: center;
-    justify-content: space-around;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
     background-color: green;
     padding: 10px;
 }
 
-header img {
-    width: 50px;
+header > img.logo {
+    width: 100px;
+    height: 95px;
+    background-color: white;
 }
 
-header .logo {
-    width: 140px;
-    height: 130px;
-    background-color: white;
+header a img.logo {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
 }
 
 header h1 {
@@ -24,12 +37,36 @@ header h1 {
     color: #d3ef50;
     text-align: center;
     padding: 10px;
+    margin: 0;
+    font-family: "Permanent Marker", cursive;
+    font-size: clamp(1.2rem, 4vw, 2rem);
+    transition: all 0.3s ease;
+}
+
+header h1:hover {
+    background-color: #d3ef50;
+    color: #003b32;
+}
+
+h2 {
+    font-family: "Permanent Marker", cursive;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
 }
 
 footer {
     display: flex;
     align-items: center;
     justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
     border: 3px solid black;
     padding: 20px;
     margin-top: 20px;
@@ -65,3 +102,117 @@ footer {
 }
 
 .logo { border-radius: 25px; }
+
+.maqueta {
+    display: flex;
+    gap: 15px;
+    margin: 20px;
+}
+
+.receta {
+    flex: 2;
+    padding: 10px;
+    border: 4px solid #e32636;
+}
+
+.ingredientes,
+.preparacion,
+.foto {
+    padding: 8px;
+    margin-bottom: 12px;
+}
+
+.ingredientes {
+    border: 4px solid #a34a9b;
+}
+
+.preparacion {
+    border: 4px solid #28a65a;
+}
+
+.fotos {
+    display: flex;
+}
+
+.foto {
+    width: 100%;
+    border: 4px solid #4549b7;
+}
+
+.foto img {
+    width: 100%;
+}
+
+.foto audio {
+    width: 100%;
+}
+
+.videos {
+    flex: 1;
+    padding: 10px;
+    border: 4px solid #4549b7;
+}
+
+.videos iframe {
+    width: 100%;
+    height: 180px;
+    border: 4px solid #e32636;
+}
+
+.mapa-principal {
+    width: 80%;
+    height: 300px;
+    margin: 20px;
+}
+
+.enlaces {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px;
+}
+
+button {
+    padding: 8px 12px;
+    border: 2px solid #003b32;
+    background-color: #003b32;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+body.modo-oscuro,
+body.modo-oscuro * {
+    background-color: black !important;
+    color: white !important;
+}
+
+@media (max-width: 700px) {
+    .maqueta {
+        flex-direction: column;
+        margin: 10px;
+    }
+
+    .mapa-principal {
+        width: calc(100% - 20px);
+        margin: 10px;
+    }
+
+    header {
+        gap: 8px;
+    }
+
+    header > img.logo {
+        width: 65px;
+        height: 65px;
+    }
+
+    header a img.logo {
+        width: 38px;
+        height: 38px;
+    }
+
+    footer {
+        padding: 12px;
+    }
+}
